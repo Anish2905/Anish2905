@@ -5,9 +5,9 @@
 **Full-Stack Software Engineer · Clinical EMR, Analytics & AI-Native Systems**  
 Kolkata, India · Building at **HLTHTek Optimus**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-05070a?style=flat-square&logo=vercel&logoColor=17d4b8)](https://portfolio-anish2905s-projects.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anishsharma-tech/)
-[![Email](https://img.shields.io/badge/anishsharma.tech%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=17d4b8)](mailto:anishsharma.tech@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=17d4b8)](https://portfolio-anish2905s-projects.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square)](https://www.linkedin.com/in/anishsharma-tech/)
+[![Email](https://img.shields.io/badge/anishsharma.tech%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=17d4b8)](mailto:anishsharma.tech@gmail.com)
 
 </div>
 
@@ -23,15 +23,63 @@ Kolkata, India · Building at **HLTHTek Optimus**
 
 ---
 
-### Core Stack
+### Tech Stack & Frameworks
 
-```text
-Frontend   │ React.js · Next.js · TypeScript · JavaScript · Material-UI · Tailwind CSS
-Backend    │ Python · Django & DRF · Flask & Plotly Dash · FastAPI · Node.js & Express
-Mobile/QA  │ Flutter & Dart · Playwright · Jest · Django unittest · Postman
-Data & Ops │ PostgreSQL (JSONB, Multi-Tenant SQL) · SQLite · MongoDB · Docker · Jenkins CI
-AI Craft   │ Claude Code · Antigravity CLI · Codex · Graphify AST · MCP Servers · SKILL.md
-```
+**Frontend & UI**  
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=ffffff)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Material UI](https://img.shields.io/badge/Material_UI-0d1117?style=flat-square&logo=mui&logoColor=007FFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0d1117?style=flat-square&logo=framer&logoColor=0055FF)
+![WebGL](https://img.shields.io/badge/WebGL-0d1117?style=flat-square&logo=webgl&logoColor=990000)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-0d1117?style=flat-square&logo=css&logoColor=38BDF8)
+
+**Backend & Analytics**  
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
+![Django](https://img.shields.io/badge/Django_%26_DRF-0d1117?style=flat-square&logo=django&logoColor=44B78B)
+![Flask](https://img.shields.io/badge/Flask-0d1117?style=flat-square&logo=flask&logoColor=ffffff)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
+![Plotly](https://img.shields.io/badge/Plotly_Dash-0d1117?style=flat-square&logo=plotly&logoColor=636EFA)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=ffffff)
+
+**Mobile & Testing**  
+![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=02569B)
+![Dart](https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=0175C2)
+![Jest](https://img.shields.io/badge/Jest-0d1117?style=flat-square&logo=jest&logoColor=C21325)
+![Testing Library](https://img.shields.io/badge/Testing_Library-0d1117?style=flat-square&logo=testinglibrary&logoColor=E33332)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![Postman](https://img.shields.io/badge/Postman-0d1117?style=flat-square&logo=postman&logoColor=FF6C37)
+
+**Data, Cloud & CI/CD**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=0F80CC)
+![Turso](https://img.shields.io/badge/Turso-0d1117?style=flat-square&logo=turso&logoColor=4FF8D2)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Jenkins](https://img.shields.io/badge/Jenkins-0d1117?style=flat-square&logo=jenkins&logoColor=D24939)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF)
+![SonarQube](https://img.shields.io/badge/SonarQube-0d1117?style=flat-square&logo=sonar&logoColor=4E9BCD)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
+
+**AI Systems & ML**  
+![Claude Code](https://img.shields.io/badge/Claude_Code-0d1117?style=flat-square&logo=claude&logoColor=D97757)
+![Anthropic](https://img.shields.io/badge/Anthropic-0d1117?style=flat-square&logo=anthropic&logoColor=ffffff)
+![Model Context Protocol](https://img.shields.io/badge/MCP_Servers-0d1117?style=flat-square&logo=modelcontextprotocol&logoColor=17d4b8)
+![Google Gemini](https://img.shields.io/badge/Antigravity_CLI-0d1117?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=ffffff)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![Keras](https://img.shields.io/badge/Keras-0d1117?style=flat-square&logo=keras&logoColor=D00000)
+![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=5C3EE8)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+
+<sub>Additional tooling: `Playwright` · `OpenAI Codex` · `Semgrep` · `Trivy` · `Graphify AST` · `ChromaDB` · `SKILL.md / AGENTS.md`</sub>
 
 ---
 
